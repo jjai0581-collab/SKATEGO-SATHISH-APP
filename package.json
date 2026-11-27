@@ -1,15 +1,1 @@
-{
-  "name": "skatego-sathish",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "echo Web assets ready"
-  },
-  "dependencies": {
-    "@capacitor/android": "6.6.3",
-    "@capacitor/core": "6.6.3"
-  },
-  "devDependencies": {
-    "@capacitor/cli": "6.6.3"
-  }
-}
+{"name":"skatego-sathish","version":"1.0.0","private":true,"scripts":{"build":"echo Web assets ready"},"dependencies":{"@capacitor/android":"6.6.3","@capacitor/core":"6.6.3"},"devDependencies":{"@capacitor/cli":"6.6.3"}}
